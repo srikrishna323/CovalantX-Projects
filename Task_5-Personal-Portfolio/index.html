@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Krishna — Full Stack Developer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">SK</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+      <li><a href="#skills" onclick="closeMobileMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="closeMobileMenu()">Projects</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-grid-lines"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        Available for work
+      </div>
+
+      <h1 class="hero-name">
+        <span class="hero-name-line">Sri</span>
+        <span class="hero-name-line accent-stroke">Krishna</span>
+      </h1>
+
+      <p class="hero-role">
+        <span class="mono">full-stack developer</span> who turns complex problems into elegant, scalable web experiences.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Years experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">Projects delivered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Happy clients</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-placeholder">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="80" r="45" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+            <ellipse cx="100" cy="175" rx="65" ry="35" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+            <text x="100" y="88" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="36" font-family="serif">SK</text>
+          </svg>
+        </div>
+        <div class="orbit orbit-1">
+          <div class="orbit-dot" data-label="React"></div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot" data-label="Node.js"></div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="orbit-dot" data-label="Python"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">
+        <span class="mono">01 &mdash;</span> About Me
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-heading">Crafting digital experiences with purpose &amp; precision.</h2>
+
+          <p>I'm Sri Krishna, a Full Stack Developer based in Hyderabad, India, with over 5 years of experience building production-grade web applications that scale. I specialize in the full development lifecycle — from architecture and API design to polished, performant frontends.</p>
+
+          <p>My approach blends engineering rigour with design sensibility. I believe great software is invisible: it just works, feels fast, and gets out of the user's way. That philosophy drives every line of code I write.</p>
+
+          <p>When I'm not shipping features, I'm contributing to open source, writing technical articles, or exploring the intersection of AI and web development.</p>
+
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Open Source Contributor</span>
+            <span class="tag">Tech Writer</span>
+            <span class="tag">Mentor</span>
+          </div>
+        </div>
+
+        <div class="about-details">
+          <div class="detail-block">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="tl-year mono">2019</div>
+                <div class="tl-content">
+                  <strong>B.Tech — Computer Science Engineering</strong>
+                  <span>JNTU Hyderabad &mdash; CGPA 8.7 / 10</span>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="tl-year mono">2015</div>
+                <div class="tl-content">
+                  <strong>Higher Secondary — Mathematics & Physics</strong>
+                  <span>Sri Chaitanya Junior College, Hyderabad</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <h3>Experience</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="tl-year mono">Now</div>
+                <div class="tl-content">
+                  <strong>Senior Full Stack Developer</strong>
+                  <span>TechNova Solutions, Hyderabad &mdash; 2022–present</span>
+                  <p class="tl-desc">Lead a team of 6 engineers building SaaS platforms used by 50k+ users. Architected a microservices migration that cut infrastructure costs by 35%.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="tl-year mono">2022</div>
+                <div class="tl-content">
+                  <strong>Full Stack Developer</strong>
+                  <span>Infosys Ltd., Hyderabad &mdash; 2019–2022</span>
+                  <p class="tl-desc">Developed enterprise-grade React applications for banking clients across APAC. Reduced page load time by 60% through SSR and code splitting.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">
+        <span class="mono">02 &mdash;</span> Skills
+      </div>
+
+      <h2 class="section-heading centered">Tools I wield with confidence.</h2>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-icon">⚛</span>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>React.js</span><div class="skill-bar"><div class="skill-fill" data-w="95"></div></div></div>
+            <div class="skill-item"><span>Next.js</span><div class="skill-bar"><div class="skill-fill" data-w="90"></div></div></div>
+            <div class="skill-item"><span>TypeScript</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></div>
+            <div class="skill-item"><span>Tailwind CSS</span><div class="skill-bar"><div class="skill-fill" data-w="92"></div></div></div>
+            <div class="skill-item"><span>Vue.js</span><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-icon">⚙</span>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>Node.js</span><div class="skill-bar"><div class="skill-fill" data-w="93"></div></div></div>
+            <div class="skill-item"><span>Python / Django</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></div>
+            <div class="skill-item"><span>GraphQL</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+            <div class="skill-item"><span>REST APIs</span><div class="skill-bar"><div class="skill-fill" data-w="95"></div></div></div>
+            <div class="skill-item"><span>PostgreSQL</span><div class="skill-bar"><div class="skill-fill" data-w="87"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <span class="skill-icon">☁</span>
+            <h3>DevOps & Cloud</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>AWS (EC2, S3, Lambda)</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></div>
+            <div class="skill-item"><span>Docker / Kubernetes</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></div>
+            <div class="skill-item"><span>CI/CD (GitHub Actions)</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></div>
+            <div class="skill-item"><span>Redis</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+            <div class="skill-item"><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" data-w="83"></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-strip">
+        <span class="tools-label mono">Also proficient in →</span>
+        <div class="tools-chips">
+          <span>Git</span><span>Figma</span><span>Jest</span><span>Cypress</span>
+          <span>Prisma</span><span>Socket.io</span><span>Stripe API</span><span>Vercel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-label">
+        <span class="mono">03 &mdash;</span> Projects
+      </div>
+
+      <h2 class="section-heading">Things I've built &amp; shipped.</h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-tag">Featured</div>
+          <div class="project-number mono">01</div>
+          <h3>FlowBoard — SaaS Project Manager</h3>
+          <p>A real-time collaborative project management platform built for remote teams. Features include Kanban boards, Gantt charts, time tracking, and Slack/GitHub integrations. Onboarded 10k+ users within 3 months of launch.</p>
+          <div class="project-tech">
+            <span>Next.js</span><span>TypeScript</span><span>Socket.io</span><span>PostgreSQL</span><span>AWS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="link-arrow">Live Demo ↗</a>
+            <a href="#" class="link-arrow ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-number mono">02</div>
+          <h3>NexPay — Payment Gateway SDK</h3>
+          <p>An open-source Node.js SDK for multi-currency payment processing with built-in fraud detection, webhook management, and a developer dashboard. 800+ GitHub stars.</p>
+          <div class="project-tech">
+            <span>Node.js</span><span>Stripe</span><span>Redis</span><span>React</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="link-arrow">npm package ↗</a>
+            <a href="#" class="link-arrow ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-number mono">03</div>
+          <h3>LinguaLeap — AI Language Tutor</h3>
+          <p>An AI-powered language learning app using spaced repetition and conversational AI to personalise lessons. Supports 12 languages with speech recognition.</p>
+          <div class="project-tech">
+            <span>React Native</span><span>Python</span><span>OpenAI API</span><span>MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="link-arrow">App Store ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-number mono">04</div>
+          <h3>DevMetrics — Engineering Analytics</h3>
+          <p>A GitHub-integrated dashboard that surfaces engineering team performance metrics: cycle time, PR review lag, deployment frequency, and DORA metrics.</p>
+          <div class="project-tech">
+            <span>Vue.js</span><span>FastAPI</span><span>GraphQL</span><span>Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="link-arrow">Case Study ↗</a>
+            <a href="#" class="link-arrow ghost">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-label">
+        <span class="mono">04 &mdash;</span> What People Say
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Sri Krishna is one of the most technically rigorous developers I've worked with. His architecture decisions saved us months of rework down the line."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RV</div>
+            <div>
+              <strong>Rajan Venkat</strong>
+              <span>CTO, TechNova Solutions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Delivered the API integration two weeks early and it was rock solid in production. Clear communicator, no surprises. Would hire again immediately."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PS</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Product Lead, FinEdge</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Sri's NexPay SDK is the cleanest payment integration we've ever used. Excellent docs, thoughtful API design, and genuinely responsive maintainer."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AM</div>
+            <div>
+              <strong>Arjun Mehta</strong>
+              <span>Founder, CartFlow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">
+        <span class="mono">05 &mdash;</span> Contact
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h2 class="section-heading">Have a project in mind? Let's talk.</h2>
+          <p>I'm currently open to freelance projects, full-time roles, and interesting collaborations. If your project needs a developer who cares about both the code and the outcome — reach out.</p>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="mono">Email</span>
+              <a href="mailto:sri.krishna.dev@gmail.com">sri.krishna.dev@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="mono">Location</span>
+              <span>Hyderabad, India &mdash; Open to remote</span>
+            </div>
+            <div class="contact-item">
+              <span class="mono">Social</span>
+              <div class="social-links">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="footer-logo">SK</div>
+          <p>Sri Krishna &mdash; Full Stack Developer</p>
+        </div>
+        <div class="footer-right">
+          <p class="mono">Designed &amp; built with care in Hyderabad.</p>
+          <p class="mono">&copy; 2024 Sri Krishna. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

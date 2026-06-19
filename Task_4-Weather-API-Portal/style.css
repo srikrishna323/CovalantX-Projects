@@ -1,0 +1,45 @@
+body{
+    height: 100%vh;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+input{
+    height: 30px;
+    width: 200px;
+    border: none;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+.container{
+    margin-top: 100px;
+}
+button{
+    height: 30px;
+    width: 85px;
+    cursor: pointer;
+    padding: 2px;
+    border: none;
+    color: white;
+    background-color: rgba(17, 15, 15, 0.877);
+    border-radius: 5px;
+}
+button:hover{
+    background-color: black;
+}
+p{
+    margin-top:30px ;
+}
+#cityName{
+    font-size:x-large;
+}
+.loading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.hidden{
+    display: none;
+}

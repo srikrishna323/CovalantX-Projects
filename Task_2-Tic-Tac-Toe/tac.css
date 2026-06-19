@@ -1,0 +1,159 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #3F6C51;
+    text-align: center;
+}
+.container{
+    height: 70vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 0.7rem;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    font-size: 8vmin;
+    color: #301A4B;
+    background-color: #DEC4A1;
+    cursor: pointer;
+}
+.next{
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 0.7rem;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    font-size: 8vmin;
+    color: red;
+    background-color: #DEC4A1;
+    cursor: pointer;
+}
+#reset{
+   padding: 1rem;
+   font-size: 1rem;
+   border-radius:0.7rem ;
+   border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    background: rgba(2, 2, 2, 0.838);
+    color: azure;
+    cursor: pointer;
+}
+.msg-conatainer{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+#new-game{
+    padding: 1rem;
+   font-size: 1rem;
+   border-radius:0.7rem ;
+   border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    background: rgba(2, 2, 2, 0.838);
+    color: azure;
+    cursor: pointer;
+}
+#msg{
+    font-size: 3rem;
+    color: #DEC4A1;
+}
+.style{
+    display: flex;
+    margin: 10px;
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius:0.7rem ;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    background: rgba(2, 2, 2, 0.838);
+    color: azure;
+    cursor: pointer;
+}
+.Player{
+    width: 135px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Computer{
+    width: 135px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#home{
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius:0.7rem ;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    background: rgba(2, 2, 2, 0.838);
+    color: azure;
+    cursor: pointer;
+}
+.PlayerScore{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.CompScore{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.score{
+    background-color: rgba(2, 2, 2, 0.838);
+    color: azure;
+    border: none;
+    border-radius: 0.5em;
+    width: 100px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Controllers{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+#home{
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius:0.7rem ;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    background: rgba(2, 2, 2, 0.838);
+    color: azure;
+    cursor: pointer;
+}
+.hide{
+    display: none;
+}

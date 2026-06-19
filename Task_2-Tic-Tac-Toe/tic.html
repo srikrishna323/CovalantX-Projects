@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic-tac-toe</title>
+    <link rel="stylesheet" href="tac.css"/>
+</head>
+<body>
+    <div class="msg-conatainer hide">
+        <p id="msg"></p>
+        <button id="new-game">New Game</button>
+    </div>
+    <main>
+        <h1>TIC TAC TOE</h1>
+    <div class="container">
+
+        <div class="VS">
+        <button class="Player style" onclick="player()">Vs Player</button>
+        <button class="Computer style" onclick="computer()">Vs Computer</button>
+        </div>
+        
+      <div class="game hide">
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+        <button class="box next"></button>
+    </div>  
+    </div> 
+      <div class="PlayerScore hide">
+      <p class="PlayerX score">Player1</p>
+      <p class="PlayerO score">Player2</p>
+      </div>
+      <div class="CompScore hide">
+        <p class="UserScore score">Player</p>
+        <p class="Comp score">Computer</p>
+      </div>
+      <div class="Controllers">
+    <button id="reset" class="hide">Reset Game</button>
+    <button id="home" class="hide" onclick="Home()" >New Game</button>
+    </div>
+    </main>
+    
+
+    <script src="toe.js"> </script>
+</body>
+</html>

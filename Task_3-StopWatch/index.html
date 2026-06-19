@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <i class="ti ti-clock"></i>
+        Stopwatch
+        
+      </div>
+      <div class="nav-links">
+        <button class="nav-link active" onclick="showSection('home')" id="link-home">
+          <i class="ti ti-home"></i> Home
+          <span class="nav-indicator"></span>
+        </button>
+        <button class="nav-link" onclick="showSection('laps')" id="link-laps">
+          <i class="ti ti-list"></i> Laps
+          <span class="nav-indicator"></span>
+        </button>
+        <button class="nav-link" onclick="showSection('about')" id="link-about">
+          <i class="ti ti-info-circle"></i> About
+          <span class="nav-indicator"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="scroll-wrapper">
+    <div class="page-content">
+
+      <!-- HOME SECTION -->
+      <section class="section active" id="section-home">
+        <div class="hero">
+          <h1>Interactive Stopwatch</h1>
+          <p>Scroll down to see the navigation bar change style. Hover menu items to see highlight effects.</p>
+          <div class="hint-pill">
+            <i class="ti ti-arrow-down"></i>
+            Scroll down to trigger the blue nav
+          </div>
+        </div>
+
+        <div class="sw-card">
+          <div class="sw-display" id="sw-display">00:00</div>
+          <div class="sw-ms" id="sw-ms">.000</div>
+          <div class="sw-controls">
+            <button class="sw-btn primary" id="btn-start" onclick="startStop()">
+              <i class="ti ti-player-play" id="btn-icon"></i>
+              <span id="btn-label">Start</span>
+            </button>
+            <button class="sw-btn" id="btn-lap" onclick="recordLap()" disabled>
+              <i class="ti ti-flag"></i> Lap
+            </button>
+            <button class="sw-btn" id="btn-reset" onclick="resetTimer()">
+              <i class="ti ti-refresh"></i> Reset
+            </button>
+          </div>
+        </div>
+
+        <div class="scroll-spacer">
+          <div class="scroll-area">
+            <p class="scroll-area-title">Scroll me to trigger nav change</p>
+            <p>As you scroll this content area, the navigation bar transitions from its default clean white style to a vivid blue with a subtle elevation shadow.</p>
+            <br>
+            <p>Hover any menu item to see the highlight effect adapt to the current nav state — white or blue.</p>
+            <br>
+            <p>The active page indicator — a small dot beneath the active link — also adapts its color when scrolled.</p>
+            <br>
+            <p>The stopwatch tracks elapsed time in minutes, seconds, and milliseconds. Tap <strong>Start</strong> to begin, <strong>Lap</strong> to record a split, and <strong>Reset</strong> to clear. Head to the Laps tab to review splits.</p>
+            <br>
+            <p>Built with plain HTML, CSS transitions, and vanilla JavaScript — no frameworks needed. Scroll position is detected via a scroll event listener that toggles a <code>.scrolled</code> class on the nav element.</p>
+            <br><br><br>
+            <p class="scroll-hint">↑ Scroll back up to restore the default nav style</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAPS SECTION -->
+      <section class="section" id="section-laps">
+        <div class="hero">
+          <h1>Lap History</h1>
+          <p>Recorded splits appear here in reverse order, with each lap's individual split time shown alongside the cumulative total.</p>
+        </div>
+        <div class="laps-section">
+          <div class="laps-header">
+            <span id="lap-count">0 laps recorded</span>
+            <button class="sw-btn" onclick="clearLaps()">
+              <i class="ti ti-trash"></i> Clear
+            </button>
+          </div>
+          <ul class="lap-list" id="lap-list">
+            <li class="lap-empty">No laps yet — start the stopwatch and tap Lap</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="section" id="section-about">
+        <div class="hero">
+          <h1>About This Demo</h1>
+          <p>A minimal interactive nav + stopwatch built with vanilla HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="about-card">
+          <h2>Navigation Behavior</h2>
+          <p>The nav bar listens for scroll events on the content area. Once the user scrolls past 40px, a <code>.scrolled</code> class is toggled on the <code>&lt;nav&gt;</code> element. CSS transitions handle the rest — background color, text color, hover states, and the active dot indicator all respond instantly.</p>
+          <div class="feature-grid">
+            <div class="feature-item"><i class="ti ti-palette"></i><span>CSS transitions on scroll threshold</span></div>
+            <div class="feature-item"><i class="ti ti-cursor-text"></i><span>Hover effects adapt to nav state</span></div>
+            <div class="feature-item"><i class="ti ti-point"></i><span>Active indicator dot per section</span></div>
+            <div class="feature-item"><i class="ti ti-clock"></i><span>Millisecond-accurate stopwatch</span></div>
+          </div>
+        </div>
+        <div class="about-card">
+          <h2>Stopwatch Implementation</h2>
+          <p>Uses <code>performance.now()</code> for high-resolution timing, updating via <code>requestAnimationFrame</code> for smooth display. Lap splits are calculated as the delta between consecutive lap totals.</p>
+        </div>
+      </section>
+
+      <div style="height: 3rem;"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
